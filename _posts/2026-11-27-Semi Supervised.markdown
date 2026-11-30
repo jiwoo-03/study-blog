@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "준 지도 학습"
+title: "준 지도 학습(Semi Supervised Learning)"
 date: 2026-11-27
 ---
 # 준 지도학습(Semi Supervised Learning)
